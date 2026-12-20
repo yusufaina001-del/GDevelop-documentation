@@ -1,4 +1,4 @@
----
+index.md
 title: Publishing games
 icon: material/cloud-upload
 ---
